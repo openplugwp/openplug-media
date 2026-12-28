@@ -4,7 +4,7 @@ Tags: media library folders, replace media, unused images, svg, media
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -56,6 +56,9 @@ It reads everything it can, and when it is not sure it says so. A link in an ema
 An SVG can hold scripts. Ours are taken out, but turn it on only if you need it, and only for people you trust.
 
 == Changelog ==
+
+= 1.0.1 =
+* Ready for the WordPress.org directory: the actions for AI tools are offered only where WordPress knows them.
 
 = 1.0.0 =
 * First public version.

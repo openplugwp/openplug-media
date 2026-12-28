@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       OPMedia
  * Description:       Put the media library in folders, replace a file without changing its address, find the files nobody uses, and upload SVGs safely.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            OpenPlugWP
@@ -18,7 +18,7 @@ namespace OpenPlug\Media;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const FOLDER  = 'openplug_folder';         // Taxonomy: a folder of the library.
 const KEPT    = '_openplug_media_kept';    // On a file: what was put away, the oldest first.
 const MORE    = '_openplug_media_more';    // On a file: files we made so that old addresses still open.
