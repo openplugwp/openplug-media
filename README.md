@@ -39,8 +39,9 @@ Without git: **Code → Download ZIP**, unzip it, rename the folder to `openplug
 
 - Folders are terms of WordPress, in a taxonomy of ours. One option for the settings, one for the last search, one table with where each file is used.
 - Old files are in `uploads/openplug-media-old`, each in a folder with a name nobody can guess, for the time you choose.
-- It contacts no other server.
+- For its work it contacts no other server.
 - Deleting the plugin removes folders, settings and old files. What is set aside goes back to the library first, in the folder `put-back` of the uploads if another file has taken its name by now. Your files stay, each at its address.
+- The copy from openplugwp.com asks our site for the list of the new versions, when WordPress looks for its own. The list is the same for everybody: the question does not say which site asks, nor which plugins it has. `add_filter( 'openplug_updates', '__return_false' );` turns it off.
 
 ## What it leaves out
 
